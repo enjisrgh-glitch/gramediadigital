@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Analisis Studi Kasus | Anggie Ciecilia Saragih</title>
+  <style>
+    :root{
+      --bg:#f8f9fb;
+      --card:#ffffff;
+      --muted:#666;
+      --accent:#0b63a7;
+    }
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:var(--bg);
+      color:#111;
+      line-height:1.45;
+      padding:24px;
+    }
+    .container{
+      max-width:900px;
+      margin:20px auto;
+      background:var(--card);
+      border-radius:10px;
+      box-shadow:0 6px 20px rgba(20,30,50,0.07);
+      padding:28px;
+    }
+    header{
+      display:flex;
+      gap:16px;
+      align-items:center;
+      margin-bottom:14px;
+    }
+    header img{
+      width:84px;
+      height:84px;
+      object-fit:cover;
+      border-radius:8px;
+      border:1px solid #eee;
+    }
+    h1{
+      font-size:20px;
+      margin:0;
+    }
+    .meta{
+      margin:12px 0 20px 0;
+      color:var(--muted);
+    }
+    .hero-img{
+      width:100%;
+      max-height:260px;
+      object-fit:cover;
+      border-radius:8px;
+      margin:10px 0 20px 0;
+      border:1px solid #eee;
+      background:#eee;
+      display:block;
+    }
+    h2{ color:var(--accent); margin-top:10px; }
+    h3{ margin:14px 0 6px; }
+    ul{ margin:8px 0 16px 24px; }
+    footer{
+      margin-top:28px;
+      color:var(--muted);
+      font-size:13px;
+      text-align:center;
+    }
+    .column-grid{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:12px;
+    }
+    @media(max-width:700px){
+      .column-grid{ grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container" role="main">
+    <header>
+      <!-- Ganti src dengan URL logo asli jika ingin sama persis -->
+      <img src="placeholder-logo.png" alt="Logo Universitas (placeholder)">
+      <div>
+        <h1>Analisis Studi Kasus pada Aplikasi Rental Mobil dan Perpustakaan Digital</h1>
+        <div class="meta">
+          <div><strong>Nama:</strong> Anggie Ciecilia Saragih</div>
+          <div><strong>NIM:</strong> 223303030618</div>
+          <div><strong>Mata Kuliah:</strong> Penjaminan Kualitas Perangkat Lunak</div>
+          <div><strong>Dosen Pengampu:</strong> Achmad Ridwan, S.T., M.Si.</div>
+          <div><strong>Fakultas:</strong> Sains dan Teknologi — <strong>Universitas:</strong> Prima Indonesia Medan</div>
+          <div><strong>Tahun:</strong> 2025</div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Ganti src dengan URL gambar ilustrasi asli jika ingin sama -->
+    <img class="hero-img" src="placeholder-perpustakaan.png" alt="Gambar Perpustakaan Digital (placeholder)">
+
+    <h2>7 Fase Siklus Perpustakaan Digital pada Aplikasi Gramedia Digital</h2>
+
+    <h3>1. Fase Perencanaan (Planning Phase) – 1 Bulan</h3>
+    <p>Menetapkan tujuan pengembangan situs Gramedia Digital berbasis web, menyediakan akses eBook melalui browser, integrasi pembayaran online, dan manajemen akun pelanggan.</p>
+    <p><strong>Aktivitas:</strong></p>
+    <ul>
+      <li>Analisis kebutuhan pengguna (pembaca, penerbit, admin)</li>
+      <li>Penentuan fitur utama seperti baca buku digital, pembelian buku eBook, dan langganan premium</li>
+      <li>Studi kelayakan (ekonomi, teknis, dan operasional)</li>
+      <li>Penjadwalan proyek & estimasi biaya</li>
+    </ul>
+    <p><strong>Dokumen yang dihasilkan:</strong></p>
+    <ul>
+      <li>Dokumen Project Charter</li>
+      <li>Dokumen Feasibility Study</li>
+      <li>Rencana proyek (Project Plan)</li>
+    </ul>
+
+    <h3>2. Fase Analisis Kebutuhan (Requirement Analysis Phase) – 1,5 Bulan</h3>
+    <p>Analisis kebutuhan berfokus pada fitur pencarian buku, login pengguna, pembacaan eBook secara online, pengaturan hak cipta (DRM), dan sistem rekomendasi buku.</p>
+    <p><strong>Aktivitas:</strong></p>
+    <ul>
+      <li>Wawancara pengguna (pembaca, pustakawan, admin Gramedia)</li>
+      <li>Identifikasi kebutuhan fungsional dan non-fungsional</li>
+    </ul>
+    <p><strong>Kebutuhan Fungsional:</strong></p>
+    <ul>
+      <li>Login/Register</li>
+      <li>Katalog buku digital</li>
+      <li>Pembayaran online</li>
+      <li>Sistem rekomendasi buku</li>
+    </ul>
+    <p><strong>Kebutuhan Non-Fungsional:</strong></p>
+    <ul>
+      <li>Keamanan data pengguna</li>
+      <li>Kecepatan akses buku digital</li>
+    </ul>
+    <p><strong>Dokumen yang dihasilkan:</strong></p>
+    <ul>
+      <li>Dokumen System Requirements Specification (SRS)</li>
+      <li>Use Case Diagram & Data Flow Diagram (DFD)</li>
+    </ul>
+
+    <h3>3. Fase Desain (Design Phase) – 2 Bulan</h3>
+    <p>Desain sistem mencakup antarmuka pengguna yang ramah dan nyaman untuk menyimpan koleksi eBook, serta sistem keamanan yang melindungi hak cipta.</p>
+    <p><strong>Aktivitas:</strong></p>
+    <ul>
+      <li>Desain UI/UX aplikasi Gramedia Digital (mobile & web)</li>
+      <li>Desain database (tabel buku, pengguna, transaksi, koleksi, dll)</li>
+      <li>Perancangan arsitektur (client-server, API, cloud storage)</li>
+      <li>Desain navigasi dan tampilan interaktif seperti rak buku digital</li>
+    </ul>
+    <p><strong>Dokumen yang dihasilkan:</strong></p>
+    <ul>
+      <li>System Design Document (SDD)</li>
+      <li>Mockup & Wireframe UI</li>
+      <li>Entity Relationship Diagram (ERD)</li>
+      <li>Arsitektur sistem (Diagram komponen)</li>
+    </ul>
+
+    <h3>4. Fase Implementasi (Implementation/Development Phase) – 3 Bulan</h3>
+    <p>Berfokus pada pembuatan modul login pengguna, pencarian buku berdasarkan judul atau kategori, tampilan pembaca eBook, dan sistem pembayaran digital.</p>
+    <p><strong>Aktivitas:</strong></p>
+    <ul>
+      <li>Pengembangan frontend: HTML, CSS, JS, React Native atau Flutter</li>
+      <li>Pengembangan backend: Node.js / Laravel / Python Django</li>
+      <li>Integrasi database: MySQL / Firebase</li>
+      <li>Pengujian internal tiap modul</li>
+    </ul>
+    <p><strong>Dokumen yang dihasilkan:</strong></p>
+    <ul>
+      <li>Source Code Repository</li>
+      <li>Coding Standard Document</li>
+      <li>Commit Log & Change Documentation</li>
+    </ul>
+
+    <h3>5. Fase Pengujian (Testing Phase) – 1,5 Bulan</h3>
+    <p>Pengujian dilakukan untuk akses ke buku digital, kecepatan pencarian, keamanan data pengguna, dan stabilitas DRM.</p>
+    <p><strong>Aktivitas:</strong></p>
+    <ul>
+      <li>Pengujian fungsional (login, baca buku, checkout)</li>
+      <li>Pengujian keamanan (akses akun, data pengguna)</li>
+      <li>Uji kompatibilitas antar perangkat (mobile, tablet, web)</li>
+      <li>Uji performa (kecepatan akses buku dan gambar)</li>
+    </ul>
+    <p><strong>Dokumen yang dihasilkan:</strong></p>
+    <ul>
+      <li>Test Plan</li>
+      <li>Test Case Document</li>
+      <li>Bug Report & Fix Report</li>
+    </ul>
+
+    <h3>6. Fase Penerapan atau Implementasi ke Produksi (Deployment Phase) – 1 Bulan</h3>
+    <p>Peluncuran platform ke server cloud seperti Google Cloud, penyiapan sistem login pengguna, serta koneksi dengan katalog buku digital yang dapat diakses publik.</p>
+    <p><strong>Aktivitas:</strong></p>
+    <ul>
+      <li>Instalasi dan konfigurasi server hosting</li>
+      <li>Publikasi aplikasi di Play Store dan App Store</li>
+      <li>Pelatihan admin & pustakawan digital</li>
+      <li>Sosialisasi ke pengguna (pembaca Gramedia)</li>
+    </ul>
+    <p><strong>Dokumen yang dihasilkan:</strong></p>
+    <ul>
+      <li>Deployment Guide</li>
+      <li>User Manual</li>
+      <li>Release Notes</li>
+    </ul>
+
+    <h3>7. Fase Pemeliharaan (Maintenance Phase) – Berjalan Terus 6 Bulan Pasca Rilis</h3>
+    <p>Pemeliharaan mencakup peningkatan performa aplikasi, pembaruan katalog buku, penguatan keamanan DRM, dan penambahan fitur rekomendasi bacaan.</p>
+    <p><strong>Aktivitas:</strong></p>
+    <ul>
+      <li>Pemantauan performa aplikasi (analytics, crash report)</li>
+      <li>Pembaruan konten buku digital</li>
+      <li>Perbaikan bug dan update versi</li>
+      <li>Penambahan fitur baru (“Gramedia AI Recommendation”)</li>
+    </ul>
+    <p><strong>Dokumen yang dihasilkan:</strong></p>
+    <ul>
+      <li>Maintenance Log</li>
+      <li>Update Documentation</li>
+      <li>Patch Notes</li>
+    </ul>
+
+    <footer>
+      Fakultas Sains dan Teknologi | Universitas Prima Indonesia Medan © 2025
+    </footer>
+
+  </main>
+</body>
+</html>
